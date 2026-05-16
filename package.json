@@ -1,0 +1,56 @@
+{
+  "name": "cognisafe",
+  "version": "0.1.0",
+  "description": "LLM observability, cost tracking, and safety scoring — by Cognisafe",
+  "main": "./dist/cjs/index.js",
+  "module": "./dist/esm/index.js",
+  "types": "./dist/cjs/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/esm/index.js",
+      "require": "./dist/cjs/index.js",
+      "types": "./dist/cjs/index.d.ts"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json && tsc -p tsconfig.esm.json",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "llm",
+    "observability",
+    "openai",
+    "anthropic",
+    "safety",
+    "monitoring",
+    "ai"
+  ],
+  "author": "Cognisafe LTD",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/AiGentSmith/node-sdk.git"
+  },
+  "homepage": "https://cognisafe.uk",
+  "devDependencies": {
+    "typescript": "^5.0.0"
+  },
+  "peerDependencies": {
+    "openai": ">=4.0.0"
+  },
+  "peerDependenciesMeta": {
+    "openai": {
+      "optional": true
+    },
+    "@anthropic-ai/sdk": {
+      "optional": true
+    }
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
